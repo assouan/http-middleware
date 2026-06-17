@@ -1,15 +1,12 @@
 {
-    "name": "assouan/http-middleware",
-    "description": "HTTP middleware utilities for the A PHP libraries.",
+    "name": "assouan/middleware",
+    "description": "HTTP middleware bundle for the A PHP libraries.",
     "type": "library",
     "license": "proprietary",
     "require": {
         "php": ">=8.5",
-        "assouan/http-message": "^0.1"
-    },
-    "autoload": {
-        "psr-4": {
-            "A\\": "src/A/"
-        }
+        "assouan/cache": "^0.1",
+        "assouan/error-handler": "^0.1",
+        "assouan/pipeline": "^0.1"
     }
 }

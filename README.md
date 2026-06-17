@@ -1,9 +1,9 @@
-# Assouan HTTP Middleware
+# Assouan Middleware
 
-HTTP middleware utilities for the A PHP libraries.
+HTTP middleware bundle for the A PHP libraries.
 
 ```bash
-composer require assouan/http-middleware
+composer require assouan/middleware
 ```
 
-Requires PHP 8.4 or later.
+Requires PHP 8.5 or later.
